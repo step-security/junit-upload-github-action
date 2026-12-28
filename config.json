@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "DataDog/junit-upload-github-action",
-    "synced_tag": "v4.1.0",
-    "synced_commit": "cdbf0b0acda1005e45c4a11d445bf3dde78e796f",
+    "synced_tag": "v4.2.0",
+    "synced_commit": "d7f44d0bc4cf89ec72b30a424d7cf710fecacc1f",
     "archived": false
   }
 }
